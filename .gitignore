@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+._*
+.Trashes
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.Trash-*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Data downloaded by notebooks
+data/
+
+# Claude Code
+.claude/
+CLAUDE.local.md
+
+# Codex
+.codex/
+AGENTS.local.md
